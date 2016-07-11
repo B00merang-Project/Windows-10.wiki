@@ -2,6 +2,13 @@
 
 We're glad you've decided to use our theme! This wiki will provide some fixes to known issues we've covered in the past.
 
+> *Useful links:*
+- [How to install a theme](http://b00merang.weebly.com/easy-installation-guide.html)
+- [Overview of CSS](http://b00merang.weebly.com/getting-started-with-css.html)
+- [Resources for developers](http://b00merang.weebly.com/resources-for-developers.html)
+
+### Recurrent issues ###
+
 1) **The window shadow looks out of place**
 
 ![frame-not-working](https://cloud.githubusercontent.com/assets/13278733/15990071/c6cb7ace-3089-11e6-9134-2dcd978d93f3.png)
@@ -41,4 +48,4 @@ Affected platforms (to date) :
 - Unity
 
 `Fix`
-If you get this bug, you are running an outdated version of our theme, since this issue has been fixed a long time ago. Please get the latest release from [our releases page](https://github.com/Elbullazul/Windows-10/releases)
+If you get this bug, you are running an outdated version of our theme, since this issue has been fixed a long time ago. Please get the latest release from [our releases page](https://github.com/Elbullazul/Windows-10/releases).
