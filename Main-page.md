@@ -1,11 +1,6 @@
 ## B00merang's Windows 10 Wiki ##
 
-We're glad you've decided to use our theme! This wiki will provide some fixes to known issues we've covered in the past.
-
-> *Useful links:*
-- [How to install a theme](http://b00merang.weebly.com/easy-installation-guide.html)
-- [Overview of CSS](http://b00merang.weebly.com/getting-started-with-css.html)
-- [Resources for developers](http://b00merang.weebly.com/resources-for-developers.html)
+We're glad you've decided to use one of our themes! This wiki will provide some fixes to known issues we've covered in the past.
 
 ### Recurrent issues ###
 
