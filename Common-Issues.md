@@ -10,6 +10,7 @@ Affected platforms (to date) :
 - Gnome 3
 
 `Fix`
+
 Open gtk-contained.css (found in the theme folder/gtk-3.0 **OR** gtk-3.20) and search for `decoration {`
 then, replace `box-shadow: 0 3px etc...` with `box-shadow: none;`. Do the same for the `decoration:backdrop` and `decoration:(inactive)` nodes.
 
@@ -20,6 +21,7 @@ Affected platforms (to date) :
 - Gnome 3
 
 `Fix`
+
 We include a version for gtk-3.20, but all too often it refuses to read it as it should. In that case, open the theme folder, delete the `gtk-3.0` directory and rename the `gtk-3.20` directory to `gtk-3.0`. Then log out and back in and all should work smoothly.
 
 3) **You get a huge USB icon in Files**
@@ -30,6 +32,7 @@ Affected platforms (to date) :
 - All supported platforms
 
 `Fix`
+
 This wrong-sized icon was only included for testing purposes and pushed without knowing it was greatly used by Nautilus (We use Cinnamon for testing), so we didn't know about the issue until some benevolent user notified us of the bug. This issue has been dealt with in the latest icon pack release (0.4.2)
 
 4) **Sidebar items look disorganized**
@@ -41,4 +44,16 @@ Affected platforms (to date) :
 - Unity
 
 `Fix`
+
 If you get this bug, you are running an outdated version of our theme, since this issue has been fixed a long time ago. Please get the latest release from [our releases page](https://github.com/Elbullazul/Windows-10/releases).
+
+5) **Cinnamon looks strange with wrong menus**
+
+![cinnamon-3.20](https://cloud.githubusercontent.com/assets/6083371/20582421/178e5214-b1af-11e6-8342-84b0d2035900.png)
+
+Affected platforms
+- Cinnamon 3.2 or higher
+
+`Fix`
+
+You're running an outdated version of the theme. Get the latest, with support for Cinnamon 3.2
