@@ -1,5 +1,3 @@
-## B00merang's Windows 10 Wiki ##
-
 We're glad you've decided to use one of our themes! This wiki will provide some fixes to known issues we've covered in the past.
 
 ### Recurrent issues ###
