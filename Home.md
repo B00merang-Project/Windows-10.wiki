@@ -14,7 +14,7 @@ This series of pages provide some useful information about common bugs and fixes
 
 
 Also, check some other themes:
->- [Windows XP themes](https://github.com/Elbullazul/WinXP-themes)
+- [Windows XP themes](https://github.com/Elbullazul/WinXP-themes)
 - [Windows 3,9x,Whistler,Vista,Seven and 8 themes](https://github.com/Elbullazul/Redmond-themes)
 - [macOS Sierra](https://github.com/B00merang-Project/macOS-Sierra)
 - [Google themes (Chrome OS, Android)](https://github.com/B00merang-Project/Chrome-OS)
