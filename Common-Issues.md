@@ -57,3 +57,14 @@ Affected platforms
 `Fix`
 
 You're running an outdated version of the theme. Get the latest, with support for Cinnamon 3.2
+
+**6) Bug with Xfce panel color**
+
+![xfce-panel](https://cloud.githubusercontent.com/assets/15310985/18445640/882d631c-78ec-11e6-9e9c-a81d62b6445e.png)
+
+Affected platforms
+- Xfce4
+
+`Fix`
+
+Install newer available version. Xfce is migrating to Gtk3 and this bug is a result of the mix of Gtk2/3 in the newer builds.
